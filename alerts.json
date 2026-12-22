@@ -1,32 +1,32 @@
 {
-  "checked_at_utc": "2026-12-21T13:59:44.561519+00:00",
+  "checked_at_utc": "2026-12-22T10:53:05.831069+00:00",
   "trades": [
     {
       "symbol": "SUNPHARMA.NS",
       "entry": 2170.8,
       "stop": 2100.78,
       "target": 2310.84,
-      "price": 2160.0,
+      "price": 2150.0,
       "status": "open",
-      "pnl_pct": -0.5
+      "pnl_pct": -0.96
     },
     {
       "symbol": "HDFCBANK.NS",
       "entry": 873.75,
       "stop": 849.55,
       "target": 922.15,
-      "price": 868.45,
+      "price": 864.7,
       "status": "open",
-      "pnl_pct": -0.61
+      "pnl_pct": -1.04
     },
     {
       "symbol": "LT.NS",
       "entry": 4347.9,
       "stop": 4249.46,
       "target": 4544.78,
-      "price": 4290.0,
+      "price": 4259.0,
       "status": "open",
-      "pnl_pct": -1.33
+      "pnl_pct": -2.04
     }
   ]
 }
